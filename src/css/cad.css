@@ -1,0 +1,193 @@
+.interface {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(120deg,#3a0f5c,#102a5c,#5a1242);
+
+    .container {
+        width: 100%;
+        padding: 2rem;
+        display: grid;
+        max-width: 800px;
+        border-radius: 20px;
+        background-color: #f1f0f7;
+        
+        .iconCouple {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            overflow: hidden;
+            border-radius: 50%;
+            align-items: center;
+            justify-self: center;
+            justify-content: center;
+            border: 6px solid #FF0800;
+            background: linear-gradient(#4338a4, #1d1d4c);
+
+            &::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                width: 100%;
+                height: 6px;
+                background: #FF0800;
+                justify-self: flex-start;
+                transform: rotate(45deg);
+            }
+
+            img {
+                width: 80%;
+                height: 80%;
+                filter: brightness(0) invert(1);
+            }
+        }
+
+        .texts {
+            width: 500px;
+            display: flex;
+            flex-flow: column;
+            align-items: center;
+            margin-bottom: 2rem;
+            justify-self: center;
+            justify-content: center;
+            transition: all .5s ease-in;
+
+            .together {
+                display: flex;
+                width: fit-content;
+                padding: .2rem 1rem;
+                align-items: center;
+                margin: 2rem 0 1rem;
+                border-radius: 100px;
+                justify-content: center;
+                background-color: #e6e3f9;
+                border: 2px solid #ddd8f6;
+
+                img {
+                    width: .9rem;
+                    filter: brightness(0) saturate(100%)
+                            invert(24%) sepia(92%)
+                            saturate(4547%) hue-rotate(248deg)
+                            brightness(95%) contrast(97%);
+                }
+
+                p {
+                    margin: 0;
+                    color: #4f34e9;
+                    font-size: .9rem;
+                    font-weight: 600;
+                    margin-left: .5rem;
+                    width: fit-content;
+                    text-transform: uppercase;
+                }
+            }
+
+            .title {
+                font-weight: 700;
+                color: #17213f;
+                font-size: 3.5rem;
+                text-align: center;
+                transition: all .5s ease-out;
+                span {
+                    background: linear-gradient(120deg,#3a0f5c,#102a5c,#5a1242);
+                    background-clip: text;
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+            }
+
+            .iconHeart {
+                position: relative;
+                width: 1.5rem;
+                display: flex;
+                height: 1.5rem;
+                margin: 1rem 0;
+                align-items: center;
+                justify-content: center;
+
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    z-index: 0;
+                    height: 2px;
+                    width: 300px;
+                    transform: translate(-50%, -50%);
+                    background: linear-gradient(45deg, #f5a7db, #f64d81, #f5a7db);
+                }
+
+                img {
+                    width: .9rem;
+                    filter: brightness(0) saturate(100%)
+                            invert(58%) sepia(91%)
+                            saturate(2740%)
+                            hue-rotate(304deg)
+                            brightness(101%)
+                            contrast(93%);
+                }
+            }
+
+            p {
+                color: #6b6f83;
+                font-size: 1.1rem;
+                text-align: center;
+                letter-spacing: .2px;
+            } 
+        }
+        .btns {
+            display: flex;
+            width: 326.233px;
+            margin-bottom: 1rem;
+            justify-self: center;
+
+            .textBtn {
+                display: flex;
+                color: #FFF;
+                font-size: 1rem;
+                cursor: pointer;
+                font-weight: 600;
+                padding: 1rem 2rem;
+                align-items: center;
+                border-radius: 100px;
+                justify-content: center;
+            }
+
+            a.textBtn {
+                width: fit-content;
+                text-decoration: none;
+                background: linear-gradient(45deg,#259f50,#1ccb5a);
+            }
+
+            button.textBtn {
+                border: none;
+                z-index: 99999;
+                margin-left: 2rem;
+                background-color: #fb2c42;
+                transition: all .3s ease-in-out, left .3s ease;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .interface {
+        background: #f1f0f7;
+    }
+}
+
+@media (max-width: 600px) {
+    .interface {
+        .container {
+            .texts {
+                width: 100%;
+                .title {
+                    font-size: 3rem;
+                }
+            }
+        }
+    }
+}
